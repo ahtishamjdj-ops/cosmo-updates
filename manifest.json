@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "configVersion": 1,
+  "config": {
+    "announcement": "",
+    "featureFlags": {},
+    "greeting": {
+      "roman": "Assalam-o-Alaikum jaan, main Cosmo hun. Main sun rahi hun, batao aaj kaisa din guzra?",
+      "urdu": "السلام علیکم جان، میں کاسمو ہوں۔ میں سن رہی ہوں، بتاؤ آج کیسا دن گزرا؟"
+    },
+    "personalities": {},
+    "voicePresets": {}
+  },
+  "bundles": {
+    "android": {
+      "version": "2.1.0",
+      "url": "bundles/android-2.1.0.zip",
+      "sha256": "0d14dde093ee27520c90ce5cea6267fab7fcdc1f0de12e40c8db39ae90af623c"
+    },
+    "windows": {
+      "version": "1.4.0",
+      "url": "bundles/windows-1.4.0.zip",
+      "sha256": "c75118adcd75512bb581f6b87e06b9019e228b9a3700f7f5ffa0e0dbc6075862"
+    }
+  },
+  "minNativeVersion": {
+    "android": "2.1.0",
+    "windows": "1.4.0"
+  },
+  "forceUpdate": {
+    "androidUrl": "https://github.com/ahtishamjdj-ops/cosmo-updates/releases/latest",
+    "message": "Cosmo ka naya version aa gaya hai. Baraye meharbani update install karein, phir baat jaari rahegi.",
+    "windowsUrl": "https://github.com/ahtishamjdj-ops/cosmo-updates/releases/latest"
+  },
+  "signature": "mnmU9CaY9O8PMRvd+47MZyaOhfVnF1XJ/DkfITmsY4Ilh7UiqJvT2Hgfm5XZSF9Ufskcwmko9v8GaaaB2audDw=="
+}
