@@ -1,6 +1,6 @@
 {
   "config": {
-    "announcement": "Jaan, icon mode theek ho gaya hai — chhote icon mein bhi Arham bolega bhi aur app bhi kholega. Eye wala icon hata diya hai, ab gol ghost avatar aayega. Arham mardana awaz mein, Cosmo Gul awaz mein.",
+    "announcement": "Jaan, API wala masla theek kar diya hai — key khud saaf ho jati hai, ghalat setting khud theek ho jati hai, aur Settings mein \"API test karein\" button aa gaya hai jo asal wajah bata dega. Ek dafa Settings mein ja kar API test daba kar dekho.",
     "featureFlags": {
       "twoModes": true,
       "personalAgent": true

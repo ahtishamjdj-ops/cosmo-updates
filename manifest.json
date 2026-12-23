@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "configVersion": 7,
+  "configVersion": 8,
   "config": {
-    "announcement": "Jaan, icon mode theek ho gaya hai — chhote icon mein bhi Arham bolega bhi aur app bhi kholega. Eye wala icon hata diya hai, ab gol ghost avatar aayega. Arham mardana awaz mein, Cosmo Gul awaz mein.",
+    "announcement": "Jaan, API wala masla theek kar diya hai — key khud saaf ho jati hai, ghalat setting khud theek ho jati hai, aur Settings mein \"API test karein\" button aa gaya hai jo asal wajah bata dega. Ek dafa Settings mein ja kar API test daba kar dekho.",
     "featureFlags": {
       "twoModes": true,
       "personalAgent": true
@@ -37,9 +37,9 @@
   },
   "bundles": {
     "android": {
-      "version": "2.1.5",
-      "url": "bundles/android-2.1.5.zip",
-      "sha256": "f8d731d3110db3d9a3204bc2e61bd3e9aa09647e41763f2f72221cf5e63dd66e"
+      "version": "2.1.6",
+      "url": "bundles/android-2.1.6.zip",
+      "sha256": "f6a806525bce5e3939a797737e0ae31635e28773bd4aa4f05f7907f5aec5f128"
     },
     "windows": {
       "version": "1.4.3",
@@ -56,5 +56,5 @@
     "message": "Cosmo ka naya version aa gaya hai. Baraye meharbani update install karein, phir baat jaari rahegi.",
     "windowsUrl": "https://github.com/ahtishamjdj-ops/cosmo-updates/releases/latest"
   },
-  "signature": "6ILUU0J+bp0EOfV+g/g9lPDGwi8da1zkYaMz8/rKYQq4XiW+Wh1sBi7uWDMc3wEjD1yyiQG7NUt5Fj13iEktDA=="
+  "signature": "iPKONltD+8R9swj7yEwWrqGzmBXPYaS6YFEl96vCLsNZPIBBOEuXnJ9Q5Z3snLylDCUs3Soa8AfAHHOSq+1vCw=="
 }
