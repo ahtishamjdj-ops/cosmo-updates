@@ -1,26 +1,50 @@
 {
   "schema": 1,
-  "configVersion": 1,
+  "configVersion": 3,
   "config": {
-    "announcement": "",
-    "featureFlags": {},
+    "announcement": "Nayi awaz aa gayi hai jaan — ab Cosmo Gul wali narm awaz mein bolegi, jo aap ne pasand ki thi. Naye avatar aa gaye hain jaan. Ab do alag characters hain: Cosmo (BAAT) pyar se baat karegi, Arham (KAAM) aap ka personal AI agent hai — Google/GitHub/Quora se maloomat la sakta hai, har app khol sakta hai, email aur social media post ke draft bana sakta hai, aur sirf aap ke kehne par camera se dekh sakta hai. Email/post wo bina tasdeeq kabhi nahi bhejta: pehle draft sunayega, bol kar poochhega \"bhej dun?\", aap ke \"bhej do\" kehne par khud bhej dega jahan app ijazat de — jahan app ki security ek tap lazmi rakhti hai wahan draft bhara hua khol kar sach bata dega ke ek tap baqi hai, button dabane ki zehmat kam se kam. \"Mujhe dekho\" par wo side par chhota ho kar kaam seekhega, \"bas karo\" par ruk jayega. Dono khud se kuch nahi karte, personal data sirf aap ke kehne par, aur data kisi ko share nahi hota.",
+    "featureFlags": {
+      "twoModes": true,
+      "personalAgent": true
+    },
     "greeting": {
-      "roman": "Assalam-o-Alaikum jaan, main Cosmo hun. Main sun rahi hun, batao aaj kaisa din guzra?",
-      "urdu": "السلام علیکم جان، میں کاسمو ہوں۔ میں سن رہی ہوں، بتاؤ آج کیسا دن گزرا؟"
+      "roman": "Assalam-o-Alaikum jaan... main Cosmo hun, aap ke paas. Batao, aaj ka din kaisa raha?",
+      "urdu": "السلام علیکم جان... میں کوسمو ہوں، آپ کے پاس۔ بتاؤ، آج کا دن کیسا رہا؟"
     },
     "personalities": {},
-    "voicePresets": {}
+    "voicePresets": {
+      "ayesha": {
+        "edgeVoice": "ur-IN-GulNeural",
+        "ratePct": -8,
+        "pitchPct": 0
+      },
+      "mahnoor": {
+        "edgeVoice": "ur-PK-UzmaNeural",
+        "ratePct": -16,
+        "pitchPct": -3
+      },
+      "zara": {
+        "edgeVoice": "ur-PK-UzmaNeural",
+        "ratePct": -2,
+        "pitchPct": 4
+      },
+      "ali": {
+        "edgeVoice": "ur-PK-AsadNeural",
+        "ratePct": -6,
+        "pitchPct": -2
+      }
+    }
   },
   "bundles": {
     "android": {
-      "version": "2.1.0",
-      "url": "bundles/android-2.1.0.zip",
-      "sha256": "0d14dde093ee27520c90ce5cea6267fab7fcdc1f0de12e40c8db39ae90af623c"
+      "version": "2.1.1",
+      "url": "bundles/android-2.1.1.zip",
+      "sha256": "918945aeb79e4316e7980a6a03f725bea4149f3f49d9961c78acb16124d681db"
     },
     "windows": {
-      "version": "1.4.0",
-      "url": "bundles/windows-1.4.0.zip",
-      "sha256": "c75118adcd75512bb581f6b87e06b9019e228b9a3700f7f5ffa0e0dbc6075862"
+      "version": "1.4.1",
+      "url": "bundles/windows-1.4.1.zip",
+      "sha256": "380bdebe54ce5c009d5466b1bfe10b95231bf091fe3bae019481781365fa39ff"
     }
   },
   "minNativeVersion": {
@@ -32,5 +56,5 @@
     "message": "Cosmo ka naya version aa gaya hai. Baraye meharbani update install karein, phir baat jaari rahegi.",
     "windowsUrl": "https://github.com/ahtishamjdj-ops/cosmo-updates/releases/latest"
   },
-  "signature": "mnmU9CaY9O8PMRvd+47MZyaOhfVnF1XJ/DkfITmsY4Ilh7UiqJvT2Hgfm5XZSF9Ufskcwmko9v8GaaaB2audDw=="
+  "signature": "jg/HPtYWfriL8P6JBp4erFllOr0YC+3+6FDE/eTauscZXNq/tPhrUGSiQW97G/FRckKmHf1qZpFDIh/VVqVHDg=="
 }
