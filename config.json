@@ -1,6 +1,6 @@
 {
   "config": {
-    "announcement": "Update lag gaya jaan — ghost avatar, Cosmo BAAT aur Arham KAAM dono aa gaye hain, aur awaaz wala masla bhi theek kar diya hai. Agar screen purani lage to app mukammal band kar ke dobara kholein.",
+    "announcement": "Jaan, icon mode theek ho gaya hai — chhote icon mein bhi Arham bolega bhi aur app bhi kholega. Eye wala icon hata diya hai, ab gol ghost avatar aayega. Arham mardana awaz mein, Cosmo Gul awaz mein.",
     "featureFlags": {
       "twoModes": true,
       "personalAgent": true

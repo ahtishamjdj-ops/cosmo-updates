@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "configVersion": 4,
+  "configVersion": 7,
   "config": {
-    "announcement": "Update lag gaya jaan — ghost avatar, Cosmo BAAT aur Arham KAAM dono aa gaye hain, aur awaaz wala masla bhi theek kar diya hai. Agar screen purani lage to app mukammal band kar ke dobara kholein.",
+    "announcement": "Jaan, icon mode theek ho gaya hai — chhote icon mein bhi Arham bolega bhi aur app bhi kholega. Eye wala icon hata diya hai, ab gol ghost avatar aayega. Arham mardana awaz mein, Cosmo Gul awaz mein.",
     "featureFlags": {
       "twoModes": true,
       "personalAgent": true
@@ -37,14 +37,14 @@
   },
   "bundles": {
     "android": {
-      "version": "2.1.2",
-      "url": "bundles/android-2.1.2.zip",
-      "sha256": "c0dc74fb43af7d00085e4ad920d10a1d057e5c8199f6fdd2ab7185a59d5acfb6"
+      "version": "2.1.5",
+      "url": "bundles/android-2.1.5.zip",
+      "sha256": "f8d731d3110db3d9a3204bc2e61bd3e9aa09647e41763f2f72221cf5e63dd66e"
     },
     "windows": {
-      "version": "1.4.1",
-      "url": "bundles/windows-1.4.1.zip",
-      "sha256": "380bdebe54ce5c009d5466b1bfe10b95231bf091fe3bae019481781365fa39ff"
+      "version": "1.4.3",
+      "url": "bundles/windows-1.4.3.zip",
+      "sha256": "7e2d9037584c9d0accc972908f80043c53a311e843582cd227b5dc16d4b43b64"
     }
   },
   "minNativeVersion": {
@@ -56,5 +56,5 @@
     "message": "Cosmo ka naya version aa gaya hai. Baraye meharbani update install karein, phir baat jaari rahegi.",
     "windowsUrl": "https://github.com/ahtishamjdj-ops/cosmo-updates/releases/latest"
   },
-  "signature": "iILO/eEcJLZ9CPScrVjv6dVQ7ARvHQ3RZR5HX/CBiQgJM2300A6svFytREZ7hZZdomLR7VNA8REazgTncCu6CQ=="
+  "signature": "6ILUU0J+bp0EOfV+g/g9lPDGwi8da1zkYaMz8/rKYQq4XiW+Wh1sBi7uWDMc3wEjD1yyiQG7NUt5Fj13iEktDA=="
 }
