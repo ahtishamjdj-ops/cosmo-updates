@@ -1,6 +1,6 @@
 {
   "config": {
-    "announcement": "Nayi awaz aa gayi hai jaan — ab Cosmo Gul wali narm awaz mein bolegi, jo aap ne pasand ki thi. Naye avatar aa gaye hain jaan. Ab do alag characters hain: Cosmo (BAAT) pyar se baat karegi, Arham (KAAM) aap ka personal AI agent hai — Google/GitHub/Quora se maloomat la sakta hai, har app khol sakta hai, email aur social media post ke draft bana sakta hai, aur sirf aap ke kehne par camera se dekh sakta hai. Email/post wo bina tasdeeq kabhi nahi bhejta: pehle draft sunayega, bol kar poochhega \"bhej dun?\", aap ke \"bhej do\" kehne par khud bhej dega jahan app ijazat de — jahan app ki security ek tap lazmi rakhti hai wahan draft bhara hua khol kar sach bata dega ke ek tap baqi hai, button dabane ki zehmat kam se kam. \"Mujhe dekho\" par wo side par chhota ho kar kaam seekhega, \"bas karo\" par ruk jayega. Dono khud se kuch nahi karte, personal data sirf aap ke kehne par, aur data kisi ko share nahi hota.",
+    "announcement": "Update lag gaya jaan — ghost avatar, Cosmo BAAT aur Arham KAAM dono aa gaye hain, aur awaaz wala masla bhi theek kar diya hai. Agar screen purani lage to app mukammal band kar ke dobara kholein.",
     "featureFlags": {
       "twoModes": true,
       "personalAgent": true

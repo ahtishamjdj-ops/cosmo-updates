@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "configVersion": 3,
+  "configVersion": 4,
   "config": {
-    "announcement": "Nayi awaz aa gayi hai jaan — ab Cosmo Gul wali narm awaz mein bolegi, jo aap ne pasand ki thi. Naye avatar aa gaye hain jaan. Ab do alag characters hain: Cosmo (BAAT) pyar se baat karegi, Arham (KAAM) aap ka personal AI agent hai — Google/GitHub/Quora se maloomat la sakta hai, har app khol sakta hai, email aur social media post ke draft bana sakta hai, aur sirf aap ke kehne par camera se dekh sakta hai. Email/post wo bina tasdeeq kabhi nahi bhejta: pehle draft sunayega, bol kar poochhega \"bhej dun?\", aap ke \"bhej do\" kehne par khud bhej dega jahan app ijazat de — jahan app ki security ek tap lazmi rakhti hai wahan draft bhara hua khol kar sach bata dega ke ek tap baqi hai, button dabane ki zehmat kam se kam. \"Mujhe dekho\" par wo side par chhota ho kar kaam seekhega, \"bas karo\" par ruk jayega. Dono khud se kuch nahi karte, personal data sirf aap ke kehne par, aur data kisi ko share nahi hota.",
+    "announcement": "Update lag gaya jaan — ghost avatar, Cosmo BAAT aur Arham KAAM dono aa gaye hain, aur awaaz wala masla bhi theek kar diya hai. Agar screen purani lage to app mukammal band kar ke dobara kholein.",
     "featureFlags": {
       "twoModes": true,
       "personalAgent": true
@@ -37,9 +37,9 @@
   },
   "bundles": {
     "android": {
-      "version": "2.1.1",
-      "url": "bundles/android-2.1.1.zip",
-      "sha256": "918945aeb79e4316e7980a6a03f725bea4149f3f49d9961c78acb16124d681db"
+      "version": "2.1.2",
+      "url": "bundles/android-2.1.2.zip",
+      "sha256": "c0dc74fb43af7d00085e4ad920d10a1d057e5c8199f6fdd2ab7185a59d5acfb6"
     },
     "windows": {
       "version": "1.4.1",
@@ -56,5 +56,5 @@
     "message": "Cosmo ka naya version aa gaya hai. Baraye meharbani update install karein, phir baat jaari rahegi.",
     "windowsUrl": "https://github.com/ahtishamjdj-ops/cosmo-updates/releases/latest"
   },
-  "signature": "jg/HPtYWfriL8P6JBp4erFllOr0YC+3+6FDE/eTauscZXNq/tPhrUGSiQW97G/FRckKmHf1qZpFDIh/VVqVHDg=="
+  "signature": "iILO/eEcJLZ9CPScrVjv6dVQ7ARvHQ3RZR5HX/CBiQgJM2300A6svFytREZ7hZZdomLR7VNA8REazgTncCu6CQ=="
 }
