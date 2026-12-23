@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "configVersion": 8,
+  "configVersion": 11,
   "config": {
-    "announcement": "Jaan, API wala masla theek kar diya hai — key khud saaf ho jati hai, ghalat setting khud theek ho jati hai, aur Settings mein \"API test karein\" button aa gaya hai jo asal wajah bata dega. Ek dafa Settings mein ja kar API test daba kar dekho.",
+    "announcement": "Yar, naya update: Arham ab Ahtisham ki jagah email, content aur freelancer proposal/client reply/delivery/revision draft usi ke andaaz mein likhega — draft pehle suna kar awaz wali tasdeeq lega, 'main Arham hun' naam se taaruf karega. API ka rasta aur chhota icon bhi mazboot kiya hai. App do dafa kholo, Settings mein Bundle version 2.1.9 confirm karo.",
     "featureFlags": {
       "twoModes": true,
       "personalAgent": true
@@ -37,14 +37,14 @@
   },
   "bundles": {
     "android": {
-      "version": "2.1.6",
-      "url": "bundles/android-2.1.6.zip",
-      "sha256": "f6a806525bce5e3939a797737e0ae31635e28773bd4aa4f05f7907f5aec5f128"
+      "version": "2.1.9",
+      "url": "bundles/android-2.1.9.zip",
+      "sha256": "fc9014a92e8474c7b08cc4bde7365d254beedb98c1fcc79187fad995c242c0cb"
     },
     "windows": {
-      "version": "1.4.3",
-      "url": "bundles/windows-1.4.3.zip",
-      "sha256": "7e2d9037584c9d0accc972908f80043c53a311e843582cd227b5dc16d4b43b64"
+      "version": "1.4.5",
+      "url": "bundles/windows-1.4.5.zip",
+      "sha256": "aa29ab4365eaa392d71e97771ecfdc48402de372ee7e3d9aa85c985b949e38ff"
     }
   },
   "minNativeVersion": {
@@ -56,5 +56,5 @@
     "message": "Cosmo ka naya version aa gaya hai. Baraye meharbani update install karein, phir baat jaari rahegi.",
     "windowsUrl": "https://github.com/ahtishamjdj-ops/cosmo-updates/releases/latest"
   },
-  "signature": "iPKONltD+8R9swj7yEwWrqGzmBXPYaS6YFEl96vCLsNZPIBBOEuXnJ9Q5Z3snLylDCUs3Soa8AfAHHOSq+1vCw=="
+  "signature": "BEhPQScN5Zy6uttkvKkJgSidnWAwoMdwJMM7UU4AOolDuW1e5/eQCEf451f8Gwai+fdsON/ywC7u+qSgt1WYAA=="
 }

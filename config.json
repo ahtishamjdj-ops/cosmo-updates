@@ -1,6 +1,6 @@
 {
   "config": {
-    "announcement": "Jaan, API wala masla theek kar diya hai — key khud saaf ho jati hai, ghalat setting khud theek ho jati hai, aur Settings mein \"API test karein\" button aa gaya hai jo asal wajah bata dega. Ek dafa Settings mein ja kar API test daba kar dekho.",
+    "announcement": "Yar, naya update: Arham ab Ahtisham ki jagah email, content aur freelancer proposal/client reply/delivery/revision draft usi ke andaaz mein likhega — draft pehle suna kar awaz wali tasdeeq lega, 'main Arham hun' naam se taaruf karega. API ka rasta aur chhota icon bhi mazboot kiya hai. App do dafa kholo, Settings mein Bundle version 2.1.9 confirm karo.",
     "featureFlags": {
       "twoModes": true,
       "personalAgent": true
