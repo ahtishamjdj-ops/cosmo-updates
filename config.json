@@ -1,13 +1,13 @@
 {
   "config": {
-    "announcement": "Yar, naya update: Arham ab Ahtisham ki jagah email, content aur freelancer proposal/client reply/delivery/revision draft usi ke andaaz mein likhega — draft pehle suna kar awaz wali tasdeeq lega, 'main Arham hun' naam se taaruf karega. API ka rasta aur chhota icon bhi mazboot kiya hai. App do dafa kholo, Settings mein Bundle version 2.1.9 confirm karo.",
+    "announcement": "Yar, naya update: ab dono characters ke naam badal sakte hain — Settings mein female aur male naam likho, jo naam rakho ge wahi salaam, taaruf, screen, status aur bol kar bulane mein aayega. Default naam Cosmo aur Arham hain. App do dafa kholo, Settings mein Bundle version 2.1.10 confirm karo.",
     "featureFlags": {
       "twoModes": true,
       "personalAgent": true
     },
     "greeting": {
-      "roman": "Assalam-o-Alaikum jaan... main Cosmo hun, aap ke paas. Batao, aaj ka din kaisa raha?",
-      "urdu": "السلام علیکم جان... میں کوسمو ہوں، آپ کے پاس۔ بتاؤ، آج کا دن کیسا رہا؟"
+      "roman": "Assalam-o-Alaikum jaan... main {name} hun, aap ke paas. Batao, aaj ka din kaisa raha?",
+      "urdu": "السلام علیکم جان... میں {name} ہوں، آپ کے پاس۔ بتاؤ، آج کا دن کیسا رہا؟"
     },
     "personalities": {},
     "voicePresets": {
