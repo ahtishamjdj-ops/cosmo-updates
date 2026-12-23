@@ -1,6 +1,6 @@
 {
   "config": {
-    "announcement": "Yar, naya update: ab dono characters ke naam badal sakte hain — Settings mein female aur male naam likho, jo naam rakho ge wahi salaam, taaruf, screen, status aur bol kar bulane mein aayega. Default naam Cosmo aur Arham hain. App do dafa kholo, Settings mein Bundle version 2.1.10 confirm karo.",
+    "announcement": "Yar, naya update: Groq ki free limit khatam ho jaye to Cosmo khud Gemini free raste par chali jayegi — Settings mein Gemini key dal do (aistudio.google.com se free milti hai, key chat mein kabhi na bhejna). Bina key ke bhi offline jawab milega, API masla loop nahi chalega. Arham ab bhi naam se taaruf karega: main Arham hun. App do dafa kholo, Settings mein Bundle version 2.1.11 confirm karo, phir API test dabao.",
     "featureFlags": {
       "twoModes": true,
       "personalAgent": true

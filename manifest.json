@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "configVersion": 12,
+  "configVersion": 13,
   "config": {
-    "announcement": "Yar, naya update: ab dono characters ke naam badal sakte hain — Settings mein female aur male naam likho, jo naam rakho ge wahi salaam, taaruf, screen, status aur bol kar bulane mein aayega. Default naam Cosmo aur Arham hain. App do dafa kholo, Settings mein Bundle version 2.1.10 confirm karo.",
+    "announcement": "Yar, naya update: Groq ki free limit khatam ho jaye to Cosmo khud Gemini free raste par chali jayegi — Settings mein Gemini key dal do (aistudio.google.com se free milti hai, key chat mein kabhi na bhejna). Bina key ke bhi offline jawab milega, API masla loop nahi chalega. Arham ab bhi naam se taaruf karega: main Arham hun. App do dafa kholo, Settings mein Bundle version 2.1.11 confirm karo, phir API test dabao.",
     "featureFlags": {
       "twoModes": true,
       "personalAgent": true
@@ -37,14 +37,14 @@
   },
   "bundles": {
     "android": {
-      "version": "2.1.10",
-      "url": "bundles/android-2.1.10.zip",
-      "sha256": "13d825e5fd8d77606fef0915421414d1cce7c7f2ef63d6fe21dda0b711042e55"
+      "version": "2.1.11",
+      "url": "bundles/android-2.1.11.zip",
+      "sha256": "8a0b51aa6a1839c1df3fe211d5bb5007853e73644c43e28c238dc560a7c95e33"
     },
     "windows": {
-      "version": "1.4.6",
-      "url": "bundles/windows-1.4.6.zip",
-      "sha256": "60a1ab31464537b5ab6f92ccd38200966f90d265d38cc9e5817e74771788926f"
+      "version": "1.4.7",
+      "url": "bundles/windows-1.4.7.zip",
+      "sha256": "7853d3de603b339f572077e448281ab07e1a6a75a12df22398f305e815007c3e"
     }
   },
   "minNativeVersion": {
@@ -56,5 +56,5 @@
     "message": "Cosmo ka naya version aa gaya hai. Baraye meharbani update install karein, phir baat jaari rahegi.",
     "windowsUrl": "https://github.com/ahtishamjdj-ops/cosmo-updates/releases/latest"
   },
-  "signature": "WOJBP3YqMzGGRQvV8c003TOBbwCfI44II8IKaYFhvRb2vdnQtK91CV+SiFZsvit8vp4NG8T36twuXregtBCdCw=="
+  "signature": "UJWRchx7VVVfWJAVuJiSHnG9v+B5URfsA9KpdKTLibGLMVz+8vwTn2pIm74PJGii5EYxTicUmZpxbfTXrEgbBA=="
 }
