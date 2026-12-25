@@ -1,6 +1,6 @@
 {
   "config": {
-    "announcement": "Yar, naya update: Arham ke liye Client Call mode aa gaya hai — guest posting / link insertion ki call par Arham client se English mein baat karega. Arham (KAAM) mein ja kar 'Client Call' dabao, pehle Settings ke Client Call hisse mein apni asal sites/DA/price/TAT likh do. Har English jawab pehle screen par Roman Urdu matlab ke saath dikhega, Arham tabhi bolega jab tum 'bol do' kaho ge — khud se kuch nahi karega. Taaruf assistant ke tor par hoga. Cosmo (BAAT) waisi ki waisi hai. App do dafa kholo, Settings mein Bundle version 2.1.12 confirm karo.",
+    "announcement": "Assalam-o-Alaikum yar, main Arham hun. Yar, Client Call behtar ho gaya hai — laptop par karna behtareen hai: headphones lagao, VB-CABLE se Arham ki awaz Meet/WhatsApp mein jayegi, apni hidayat dete waqt Meet mic mute rakho ya Bol do button dabao. Settings mein Client Data bhar do (client site ke problems, competitor aage kyun hai, evidence, solution) — Arham sirf usi se convince karega, audit/numbers/guarantee khud se nahi banayega. Taaruf mein saaf kahega main AI assistant hun, Ahtisham ki taraf se bol raha hun, baat transcribe hogi, ijazat poochhega. Har jawab Roman Urdu matlab ke saath screen par, sirf 'bol do' par bolega, 45 second baad purana jawab stale. Call ki baat save nahi hoti. Android par ek phone mushkil hai, Teleprompter mode hai. Bundle version 2.1.13 confirm karo.",
     "featureFlags": {
       "twoModes": true,
       "personalAgent": true,
